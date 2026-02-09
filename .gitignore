@@ -36,4 +36,11 @@ env/
 
 # OS
 .DS_Store
-Thumbs.db
+Thumbs.dbnode
+
+
+
+# Node.js / Next.js
+node_modules/
+.next/
+dist/
