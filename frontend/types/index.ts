@@ -32,5 +32,6 @@ export interface LoginCredentials {
 
 export interface SignupData {
   email: string;
+  name: string;
   password: string;
 }
